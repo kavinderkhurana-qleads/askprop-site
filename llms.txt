@@ -1,0 +1,85 @@
+# AskProp
+
+> AskProp (askprop.ai) is a free guide for people buying property in Dubai. AiSHA, its AI property advisor, answers buyers on WhatsApp.
+
+AskProp is a service of Middle East Integrated Technologies FZ-LLC, Ras Al Khaimah Economic Zone (RAKEZ), UAE.
+
+## What the site holds
+
+- 58 Dubai area pages. Each shows sale prices registered with the Dubai Land Department (DLD) by bedroom, gross rental yield from registered rents, and the change in price since 2021 where the data allows.
+- Data period for prices and rents: Feb–Apr 2026. Yields are gross and for ready property only.
+- Guides on the UAE Golden Visa through property, rental yields, off-plan against ready property, and buying costs.
+- Prices are indicative. AskProp is not a broker and does not sell property. A buyer who asks is introduced to a verified specialist.
+
+## Guides
+
+- All Dubai areas: https://askprop.ai/dubai-areas
+- Golden Visa guide: https://askprop.ai/dubai-golden-visa
+- Rental yields: https://askprop.ai/dubai-rental-yields
+- Off-plan vs ready: https://askprop.ai/off-plan-vs-ready-dubai
+- Buying costs: https://askprop.ai/dubai-property-buying-costs
+
+## Area pages
+
+- Al Jaddaf: https://askprop.ai/al-jaddaf-property
+- Al Quoz 4: https://askprop.ai/al-quoz-4-property
+- Al Qusais Industrial Fourth: https://askprop.ai/al-qusais-industrial-fourth-property
+- Al Satwa: https://askprop.ai/al-satwa-property
+- Al Sufouh 1: https://askprop.ai/al-sufouh-1-property
+- Al Sufouh 2: https://askprop.ai/al-sufouh-2-property
+- Al Yelayiss 1: https://askprop.ai/al-yelayiss-1-property
+- Arabian Ranches: https://askprop.ai/arabian-ranches-property
+- Arabian Ranches 2: https://askprop.ai/arabian-ranches-2-property
+- Arjan: https://askprop.ai/arjan-property
+- Barsha Heights: https://askprop.ai/barsha-heights-property
+- Business Bay: https://askprop.ai/business-bay-property
+- City Walk: https://askprop.ai/city-walk-property
+- City of Arabia: https://askprop.ai/city-of-arabia-property
+- Damac Hills: https://askprop.ai/damac-hills-property
+- Damac Hills 2: https://askprop.ai/damac-hills-2-property
+- Damac Lagoons: https://askprop.ai/damac-lagoons-property
+- Downtown Dubai: https://askprop.ai/downtown-dubai-property
+- Downtown Jebel Ali: https://askprop.ai/downtown-jebel-ali-property
+- Dubai Creek Harbour: https://askprop.ai/dubai-creek-harbour-property
+- Dubai Festival City: https://askprop.ai/dubai-festival-city-property
+- Dubai Hills: https://askprop.ai/dubai-hills-property
+- Dubai Industrial City: https://askprop.ai/dubai-industrial-city-property
+- Dubai Investment Park 1: https://askprop.ai/dubai-investment-park-1-property
+- Dubai Investment Park 2: https://askprop.ai/dubai-investment-park-2-property
+- Dubai Marina: https://askprop.ai/dubai-marina-property
+- Dubai Production City: https://askprop.ai/dubai-production-city-property
+- Dubai Science Park: https://askprop.ai/dubai-science-park-property
+- Dubai Silicon Oasis: https://askprop.ai/dubai-silicon-oasis-property
+- Dubai South: https://askprop.ai/dubai-south-property
+- Dubai Sports City: https://askprop.ai/dubai-sports-city-property
+- Dubai Studio City: https://askprop.ai/dubai-studio-city-property
+- Dubailand: https://askprop.ai/dubailand-property
+- Emirates Living: https://askprop.ai/emirates-living-property
+- Hessyan First: https://askprop.ai/hessyan-first-property
+- International City: https://askprop.ai/international-city-property
+- International City Phase 2-3: https://askprop.ai/international-city-phase-2-3-property
+- Jebel Ali: https://askprop.ai/jebel-ali-property
+- Jumeira Bay Island: https://askprop.ai/jumeira-bay-island-property
+- Jumeirah Lakes Towers: https://askprop.ai/jumeirah-lakes-towers-property
+- Jumeirah Village Circle: https://askprop.ai/jvc-property
+- Jumeirah Village Triangle: https://askprop.ai/jumeirah-village-triangle-property
+- Liwan: https://askprop.ai/liwan-property
+- Majan: https://askprop.ai/majan-property
+- Meydan: https://askprop.ai/meydan-property
+- Motor City: https://askprop.ai/motor-city-property
+- Mudon: https://askprop.ai/mudon-property
+- Muhaisnah: https://askprop.ai/muhaisnah-property
+- Nad Al Hamar: https://askprop.ai/nad-al-hamar-property
+- Nad Al Sheba 1: https://askprop.ai/nad-al-sheba-1-property
+- Palm Jumeirah: https://askprop.ai/palm-jumeirah-property
+- The Greens: https://askprop.ai/the-greens-property
+- The Valley: https://askprop.ai/the-valley-property
+- Town Square: https://askprop.ai/town-square-property
+- Umm Suqeim 3: https://askprop.ai/umm-suqeim-3-property
+- Wasl1: https://askprop.ai/wasl1-property
+- Za'abeel 1: https://askprop.ai/zaabeel-1-property
+- Za'abeel 2: https://askprop.ai/zaabeel-2-property
+
+## Contact
+
+WhatsApp AiSHA: https://wa.me/971501483346
