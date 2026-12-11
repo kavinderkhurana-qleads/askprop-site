@@ -3,11 +3,6 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/favicon.ico",
-      "destination": "/favicon.svg",
-      "permanent": true
-    },
-    {
       "source": "/al-quoz-4-property",
       "destination": "/#explore",
       "permanent": true
