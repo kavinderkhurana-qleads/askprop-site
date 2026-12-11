@@ -6,6 +6,71 @@
       "source": "/favicon.ico",
       "destination": "/favicon.svg",
       "permanent": true
+    },
+    {
+      "source": "/al-quoz-4-property",
+      "destination": "/#explore",
+      "permanent": true
+    },
+    {
+      "source": "/al-qusais-industrial-fourth-property",
+      "destination": "/#explore",
+      "permanent": true
+    },
+    {
+      "source": "/al-sufouh-1-property",
+      "destination": "/#explore",
+      "permanent": true
+    },
+    {
+      "source": "/al-sufouh-2-property",
+      "destination": "/#explore",
+      "permanent": true
+    },
+    {
+      "source": "/al-yelayiss-1-property",
+      "destination": "/#explore",
+      "permanent": true
+    },
+    {
+      "source": "/hessyan-first-property",
+      "destination": "/#explore",
+      "permanent": true
+    },
+    {
+      "source": "/jumeira-bay-island-property",
+      "destination": "/#explore",
+      "permanent": true
+    },
+    {
+      "source": "/zaabeel-1-property",
+      "destination": "/#explore",
+      "permanent": true
+    },
+    {
+      "source": "/zaabeel-2-property",
+      "destination": "/#explore",
+      "permanent": true
+    },
+    {
+      "source": "/dubai-areas",
+      "destination": "/#explore",
+      "permanent": true
+    },
+    {
+      "source": "/dubai-golden-visa",
+      "destination": "/#golden-visa",
+      "permanent": true
+    },
+    {
+      "source": "/dubai-rental-yields",
+      "destination": "/#yields",
+      "permanent": true
+    },
+    {
+      "source": "/dubai-property-buying-costs",
+      "destination": "/#costs",
+      "permanent": true
     }
   ],
   "headers": [
