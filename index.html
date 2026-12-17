@@ -591,7 +591,7 @@ function ask(q){
  if(location.hash&&location.hash!=='#chat'){history.pushState(null,'',location.pathname);route()}
  const n=used();
  if(n>=ASKC.limit){busy=true;startChat();say(q,()=>Promise.resolve(limitNote()));return}
- const res=answer(q);if(res&&res.go){location.hash=res.go;return}
+ const res0=answer(q);if(res0&&res0.go){location.hash=res0.go;return}const res=ASKC.api?null:res0;
  localStorage.setItem(dayKey(),n+1);
  busy=true;startChat();
  let job;
@@ -623,7 +623,7 @@ function render(res){
  el.innerHTML=`<svg class="k" width="28" height="28" aria-hidden="true"><use href="#key"/></svg><div class="ab">${res.h}`+
   (res.src.length?`<div class="src"><small>Sources</small>${res.src.map(s=>`<span>${esc(s)}</span>`).join('')}</div>`:'')+
   (res.follow&&res.follow.length?`<div class="follow">${res.follow.map(f=>`<button class="chip press" type="button" data-ask="${esc(f)}">${esc(f)}</button>`).join('')}</div>`:'')+
-  `<div class="hand"><span>${res.wa?esc(ASKC.waLine||'Continue on WhatsApp with AiSHA to get the free trial.'):'Want today’s prices for real units? A verified specialist can help, free.'}</span><a class="wa2 press" href="${wa}"><svg width="15" height="15" aria-hidden="true"><use href="#wa"/></svg>Continue on WhatsApp</a></div></div>`;
+  `<div class="hand"><span>${res.wa==='broker'?'Continue on WhatsApp with AiSHA to get the free trial.':res.wa?'Continue on WhatsApp with AiSHA':'Want today’s prices for real units? A verified specialist can help, free.'}</span><a class="wa2 press" href="${wa}"><svg width="15" height="15" aria-hidden="true"><use href="#wa"/></svg>Continue on WhatsApp</a></div></div>`;
  [...el.querySelector('.ab').children].forEach((c,i)=>{c.classList.add('rv');c.style.animationDelay=(i*90)+'ms'});
  convo.append(el);const v=$('#v-chat');requestAnimationFrame(()=>v.scrollTo({top:Math.max(0,el.offsetTop-90),behavior:'smooth'}));
  $('#waBig').href=wa;
