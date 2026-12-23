@@ -583,7 +583,7 @@ function startChat(){if(started)return;started=true;stage.classList.add('leaving
 const ASKC=Object.assign({api:'',limit:20,warn:2},window.ASK||{});const HIST=[];
 function dayKey(){const d=new Date();return 'aisha-q-'+d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
 function used(){return +(localStorage.getItem(dayKey())||0)}
-function logLayer(layer,kind){if(!ASKC.api)return;try{navigator.sendBeacon(ASKC.api.replace(/\/ask$/,'/log'),new Blob([JSON.stringify({layer,kind:kind||''})],{type:'application/json'}))}catch(e){}}
+function logLayer(layer,kind){if(!ASKC.api||!/\/ask$/.test(ASKC.api))return;try{navigator.sendBeacon(ASKC.api.replace(/\/ask$/,'/log'),new Blob([JSON.stringify({layer,kind:kind||''})],{type:'application/json'}))}catch(e){}}
 const WAQ=WA+encodeURIComponent(CANON+'.');
 function limitNote(){return{h:`<p>You have reached today's ${ASKC.limit} questions. If you are serious about buying, AiSHA can carry on with you on WhatsApp now, free.</p>`,src:[],subject:'',follow:[],kind:'limit'}}
 function ask(q){
